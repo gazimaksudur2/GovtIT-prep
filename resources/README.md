@@ -2,12 +2,13 @@
 
 [Home](../README.md) · [Job guides](../jobs/README.md)
 
-This is the planned lesson index. Each subject will link to a learning sequence, worked questions and quick revision as it becomes available.
+Linked subjects include worked questions and quick revision. Unlinked subjects are planned.
 
 | Subject | Skills to practise |
 |---|---|
-| Digital logic | Convert number systems, simplify Boolean expressions and draw circuits |
-| Data structures and algorithms | Trace operations, choose structures and compare running times |
+| [Digital logic](digital-logic/README.md) | Convert number systems, simplify Boolean expressions and draw circuits |
+| [Data structures](data-structures/README.md) | Trace operations and choose structures |
+| [Algorithms](algorithms/README.md) | Compare running times and solve graph and optimization problems |
 | Structured programming and OOP | Trace code, find errors and explain object design |
 | Software engineering | Turn requirements into designs and test cases |
 | Database management | Write SQL, normalize relations and reason about concurrent transactions |

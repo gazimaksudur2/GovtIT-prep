@@ -5,7 +5,7 @@ Apply these instructions across the repository. Help candidates prepare for Bang
 ## Keep two content trees
 
 - Put reusable knowledge, worked examples, topic practice, formula sheets and revision notes in `resources/<subject>/`. Give each subject a README with a study sequence and checklist. Split substantial topics into individual pages. Maintain one canonical explanation per topic.
-- Put recruitment details in `jobs/<organization>/<role>/`. Keep original documents in `notices/`, a sourced syllabus at role level and guides, past papers and mocks under the relevant exam stage. Link directly to relevant lessons. Preserve older notices and identify the cycle when requirements change.
+- Put recruitment details in `jobs/<organization>/<role>/`. Record the notice identifier, date and relevant page. Keep any retained documents in `notices/`, a sourced syllabus at role level and guides, past papers and mocks under the relevant exam stage. Link directly to relevant lessons. Preserve older citations and identify the cycle when requirements change.
 - Use the root README as the homepage. Update both indexes and the role guide as material becomes available. Mark planned material plainly. Avoid empty scaffolding, duplicate pages and links to missing files. Add other roles and stages only when requested.
 
 ## Write for exam preparation
@@ -22,4 +22,4 @@ Apply these instructions across the repository. Help candidates prepare for Bang
 - Use UTF-8, lowercase kebab-case paths, README.md indexes, one descriptive H1 per page and ordered heading levels. Use explicit relative file links including extensions, with stable descriptive text. Prefer page links over generated heading anchors.
 - Use ordinary Markdown, simple tables, fenced code with language identifiers and accessible images with relative paths and alt text. Explain diagrams and formulas in text. Keep essential content readable without HTML, plugins, scripts or a specific renderer.
 - Keep Markdown as the source of truth. Defer website tooling, themes, generated navigation and application code. A future site can map README files to landing pages and rewrite internal links during its build.
-- Before each review, check local links, index reachability, syllabus coverage for the milestone, source accuracy and worked answers. Run relevant examples when possible. Check the diff and preserve unrelated user changes. Report what remains unverified.
+- Before each review, check local links, index reachability, syllabus coverage for the milestone, source accuracy and worked answers. Run relevant examples when possible. Check the diff and preserve unrelated user changes. Report what remains unverified. Stage only milestone changes and make a descriptive local commit before each review. Leave pushing to the user.

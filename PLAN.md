@@ -6,8 +6,8 @@ Estimate of nine review turns, including setup. Each row is a review point. If a
 
 | Turn | Deliverable | State |
 |---|---|---|
-| 1 | Repository instructions, navigation, preserved notice, syllabus and study sequence | Ready for review |
-| 2 | Digital logic, data structures and algorithms with circuit examples, traces and complexity analysis | Planned |
+| 1 | Repository instructions, navigation, notice citation, syllabus and study sequence | Complete |
+| 2 | Digital logic, data structures and algorithms with circuit examples, traces and complexity analysis | Ready for review |
 | 3 | Structured programming, OOP and software engineering with code tracing, design and testing | Planned |
 | 4 | DBMS and operating systems with SQL, normalization, transactions, scheduling and memory problems | Planned |
 | 5 | Data communication, networking, Internet, client-server architecture, web technology and programming with subnetting and request tracing | Planned |

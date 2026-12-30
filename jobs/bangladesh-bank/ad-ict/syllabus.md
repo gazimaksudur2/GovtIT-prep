@@ -2,7 +2,7 @@
 
 [Role overview](README.md) · [Written guide](written/README.md)
 
-Source — [Bangladesh Bank Notice 95/2026, page 1, Written Test](notices/exam-content-2026.pdf). The table preserves the section names. The topic list below splits grouped terms for readability.
+Source — Bangladesh Bank, Notice 95/2026, 3 December 2026, page 1, Written Test. The table preserves the section names. The topic list below splits grouped terms for readability.
 
 | Section | Marks | Share |
 |---|---:|---:|
