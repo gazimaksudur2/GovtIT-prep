@@ -8,8 +8,8 @@ Estimate of nine review turns, including setup. Each row is a review point. If a
 |---|---|---|
 | 1 | Repository instructions, navigation, notice citation, syllabus and study sequence | Complete |
 | 2 | Digital logic, data structures and algorithms with circuit examples, traces and complexity analysis | Complete |
-| 3 | Structured programming, OOP and software engineering with code tracing, design and testing | Ready for review |
-| 4 | DBMS and operating systems with SQL, normalization, transactions, scheduling and memory problems | Planned |
+| 3 | Structured programming, OOP and software engineering with code tracing, design and testing | Complete |
+| 4 | DBMS and operating systems with SQL, normalization, transactions, scheduling and memory problems | Ready for review |
 | 5 | Data communication, networking, Internet, client-server architecture, web technology and programming with subnetting and request tracing | Planned |
 | 6 | Secure programming, cybersecurity, data security, data centres, cloud and virtualization with defensive scenarios | Planned |
 | 7 | Emerging technologies, big data, fintech, payment systems and CBDC with sourced Bangladesh examples | Planned |

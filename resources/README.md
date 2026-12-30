@@ -12,8 +12,8 @@ Linked subjects include worked questions and quick revision. Unlinked subjects a
 | [Structured programming](structured-programming/README.md) | Trace C functions and process strings, arrays and records |
 | [Object-oriented programming](object-oriented-programming/README.md) | Design classes and trace object lifetime and virtual calls |
 | [Software engineering](software-engineering/README.md) | Model requirements, design tests and calculate schedules |
-| Database management | Write SQL, normalize relations and reason about concurrent transactions |
-| Operating systems | Calculate scheduling metrics and trace page replacement |
+| [Database management systems](database-management/README.md) | Write SQL, normalize relations and reason about concurrent transactions |
+| [Operating systems](operating-systems/README.md) | Calculate scheduling metrics and trace page replacement |
 | Data communication and networking | Calculate transmission delays and subnets, explain protocols |
 | Internet and web programming | Trace a client request through DNS, HTTP, application and database |
 | Cybersecurity and secure programming | Identify risks, select safeguards and explain data protection |

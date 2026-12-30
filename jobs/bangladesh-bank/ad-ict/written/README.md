@@ -10,7 +10,7 @@ Use this sequence to build on earlier concepts. Tick a group in your own copy on
 
 - [ ] [Digital logic](../../../../resources/digital-logic/README.md) → [Data structures](../../../../resources/data-structures/README.md) → [Algorithms](../../../../resources/algorithms/README.md). Draw a circuit and trace an algorithm by hand.
 - [ ] [Structured programming](../../../../resources/structured-programming/README.md) → [Object-oriented programming](../../../../resources/object-oriented-programming/README.md) → [Software engineering](../../../../resources/software-engineering/README.md). Trace code and turn a rule into a design and tests.
-- [ ] DBMS and operating systems. Work through a transaction conflict and a CPU scheduling problem.
+- [ ] [Database management systems](../../../../resources/database-management/README.md) → [Operating systems](../../../../resources/operating-systems/README.md). Write a query, analyze a transaction conflict and trace CPU and memory decisions.
 - [ ] Data communication, networking, Internet, client-server architecture, web technology and programming. Trace a browser request and solve a subnet problem.
 - [ ] Secure programming, cybersecurity, data security, data centres, cloud computing and virtualization. Explain how a banking service protects records and recovers from a failure.
 - [ ] Emerging technologies, big data, fintech, payment systems and CBDC. Draw a payment flow and explain where settlement occurs.
@@ -29,6 +29,16 @@ The notice names the programming subjects without prescribing a language. These 
 2. Read the [Account contract](../../../../resources/object-oriented-programming/classes.md). Cover the method body and write your own withdrawal operation. Predict the result and balance after each request.
 3. Turn the same rule into [requirements and data flows](../../../../resources/software-engineering/requirements.md). Draw the [sequence diagram](../../../../resources/software-engineering/design.md) and derive [boundary tests](../../../../resources/software-engineering/testing.md). Explain why checking only the final balance can miss an error.
 4. Finish with the [critical path exercise](../../../../resources/software-engineering/estimation.md). Calculate earliest finishes before looking at the completed table.
+
+### Third practice session
+
+These are original exercises. The notice leaves the SQL dialect open. Use the SQLite dataset to check your answers after writing them by hand.
+
+1. Draw the [joint ownership model](../../../../resources/database-management/relational-model.md). Solve the [normalization problem](../../../../resources/database-management/normalization.md) from the dependencies alone. Justify both minimality of the key and losslessness of each split.
+2. Use the [practice tables](../../../../resources/database-management/sql.md) to write a [branch report](../../../../resources/database-management/reports.md) including branches with no accounts. Check why summing after a join to Ownership inflates the total.
+3. Trace the [transfer and rollback](../../../../resources/database-management/transactions.md). Draw the [precedence graph](../../../../resources/database-management/concurrency.md) and explain how its cycle differs from a [resource deadlock](../../../../resources/operating-systems/deadlocks.md).
+4. Draw the [CPU schedules](../../../../resources/operating-systems/scheduling.md) without looking at the answers. Check that your waiting and turnaround times differ by each job's burst time.
+5. Solve the [address translation](../../../../resources/operating-systems/memory.md), [page replacement](../../../../resources/operating-systems/replacement.md) and [disk movement](../../../../resources/operating-systems/storage.md) exercises. Label each answer with its unit.
 
 ## Remaining 50 marks
 
