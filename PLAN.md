@@ -12,8 +12,8 @@ Estimate of nine review turns, including setup. Each row is a review point. If a
 | 4 | DBMS and operating systems with SQL, normalization, transactions, scheduling and memory problems | Complete |
 | 5 | Data communication, networking, Internet, client-server architecture, web technology and programming with subnetting and request tracing | Complete |
 | 6 | Secure programming, cybersecurity, data security, data centres, cloud and virtualization with defensive scenarios | Complete |
-| 7 | Emerging technologies, big data, fintech, payment systems and CBDC with sourced Bangladesh examples | Ready for review |
-| 8 | Statistics, general math, English focus writing and Bangla-to-English translation with worked sets and model responses | Planned |
+| 7 | Emerging technologies, big data, fintech, payment systems and CBDC with sourced Bangladesh examples | Complete |
+| 8 | Statistics, general math, English focus writing and Bangla-to-English translation with worked sets and model responses | Ready for review |
 | 9 | Two original 200-mark papers, separate worked solutions, suggested marking guides, revision links and final audit | Planned |
 
 For turns 2–8, publish reusable topic pages, written practice and quick revision alongside each subject index. Link them from the written guide. At each checkpoint review accuracy, depth and navigation. At release verify every syllabus item has a lesson and practice, both papers balance by section and every page can be reached from home.

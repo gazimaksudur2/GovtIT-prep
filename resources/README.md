@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Job guides](../jobs/README.md)
 
-Linked subjects include worked questions and quick revision. Unlinked subjects are planned.
+Each subject has a study sequence, worked questions and quick revision.
 
 | Subject | Skills to practise |
 |---|---|
@@ -25,6 +25,6 @@ Linked subjects include worked questions and quick revision. Unlinked subjects a
 | [Fintech and banking](fintech-and-banking/README.md) | Trace Bangladesh payment flows, calculate settlement and explain CBDC |
 | [Emerging technologies](emerging-technologies/README.md) | Evaluate AI, IoT, automation and distributed ledger designs |
 | [Big data](big-data/README.md) | Compare analytical workloads, distributed computation and event processing |
-| Statistics | Summarize data and interpret variation |
-| General mathematics | Solve percentage, ratio, work and rate problems |
-| English and translation | Develop an argument and translate Bangla passages accurately |
+| [Statistics](statistics/README.md) | Summarize data, calculate probabilities and interpret variation |
+| [General mathematics](mathematics/README.md) | Solve percentage, ratio, work and rate problems |
+| [English writing and translation](english/README.md) | Develop an argument and translate Bangla passages accurately |

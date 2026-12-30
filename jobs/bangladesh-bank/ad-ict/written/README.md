@@ -66,12 +66,21 @@ Start on paper. The notice does not prescribe a web programming language. These 
 4. Calculate [storage volume](../../../../resources/big-data/architecture.md), trace a [MapReduce job](../../../../resources/big-data/distributed.md) and handle [late or duplicate records](../../../../resources/big-data/streams.md).
 5. Attempt the [15-mark payment cycle case](payment-case.md) before checking the [separate worked answers](payment-solution.md). The marks are for practice only.
 
-## Remaining 50 marks
+## Non-ICT preparation — 50 marks
 
-- [ ] General math (20). Show each step and check the result against the original conditions.
-- [ ] Statistics (10). State the formula, calculate the result and explain its meaning.
-- [ ] Focus writing in English (10). Make a clear claim, support it with an example and conclude.
-- [ ] Bangla to English translation (10). Check names, numbers, tense and meaning against the passage.
+The [notice summary](../syllabus.md) gives the section marks. The topics, question types and suggested marking below are practice choices. Follow the instructions printed on the exam paper.
+
+- [ ] [General math](../../../../resources/mathematics/README.md) (20). Show each step and check the result against the original conditions.
+- [ ] [Statistics](../../../../resources/statistics/README.md) (10). State the formula, calculate the result and explain its meaning.
+- [ ] [Focus writing in English](../../../../resources/english/focus-writing.md) (10). Make a clear claim, support it with an example and conclude.
+- [ ] [Bangla to English translation](../../../../resources/english/translation.md) (10). Check names, numbers, tense and meaning against the passage.
+
+### Seventh practice session
+
+1. Solve one [reverse percentage](../../../../resources/mathematics/percentages.md) problem and one [work-rate problem](../../../../resources/mathematics/rates.md). Check the base of each rate.
+2. Use a [frequency table](../../../../resources/statistics/averages.md) to find the mean and [standard deviation](../../../../resources/statistics/dispersion.md). Explain how [sampling without replacement](../../../../resources/statistics/probability.md) changes a second draw.
+3. Outline one [focus essay](../../../../resources/english/model-essays.md) and translate one [Bangla passage](../../../../resources/english/passages.md) before reading the models.
+4. Complete the [50-mark practice set](non-ict-practice.md) without notes. Use the [worked answers and suggested marking](non-ict-solutions.md) to record marks by section. Rewrite the weakest answer before your next attempt.
 
 ## Mock practice
 
