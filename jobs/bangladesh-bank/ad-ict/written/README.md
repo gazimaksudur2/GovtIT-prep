@@ -12,7 +12,7 @@ Use this sequence to build on earlier concepts. Tick a group in your own copy on
 - [ ] [Structured programming](../../../../resources/structured-programming/README.md) → [Object-oriented programming](../../../../resources/object-oriented-programming/README.md) → [Software engineering](../../../../resources/software-engineering/README.md). Trace code and turn a rule into a design and tests.
 - [ ] [Database management systems](../../../../resources/database-management/README.md) → [Operating systems](../../../../resources/operating-systems/README.md). Write a query, analyze a transaction conflict and trace CPU and memory decisions.
 - [ ] [Data communication](../../../../resources/data-communication/README.md) → [Computer networks and the Internet](../../../../resources/computer-networks/README.md) → [Web technologies and programming](../../../../resources/web-technologies/README.md). Allocate subnets and trace a report request through a client-server system.
-- [ ] Secure programming, cybersecurity, data security, data centres, cloud computing and virtualization. Explain how a banking service protects records and recovers from a failure.
+- [ ] [Cybersecurity](../../../../resources/cybersecurity/README.md) → [Data security](../../../../resources/data-security/README.md) → [Secure programming](../../../../resources/secure-programming/README.md) → [Data centres](../../../../resources/data-centres/README.md) → [Cloud computing and virtualization](../../../../resources/cloud-computing/README.md). Explain how a reporting service protects data and recovers from a failure.
 - [ ] Emerging technologies, big data, fintech, payment systems and CBDC. Draw a payment flow and explain where settlement occurs.
 
 ### First practice session
@@ -49,6 +49,14 @@ Start on paper. The notice does not prescribe a web programming language. These 
 3. Draw the [DNS exchange](../../../../resources/computer-networks/services.md) and [TCP handshake](../../../../resources/computer-networks/transport.md). Follow the [client-server request](../../../../resources/web-technologies/architecture.md) and identify the IP address, port, URL path and parameter used at each step.
 4. Write a [GET request and response](../../../../resources/web-technologies/http.md) for an existing branch with no accounts. Explain the difference between [cached data and session state](../../../../resources/web-technologies/state.md).
 5. Sketch the [HTML form and JavaScript handler](../../../../resources/web-technologies/browser.md). Predict results for IDs 1, 3 and 9, then compare with the [server-side SQL and response logic](../../../../resources/web-technologies/server.md).
+
+### Fifth practice session
+
+1. Describe a report failure using the [CIA triad](../../../../resources/cybersecurity/risk.md). Explain what a [firewall, IDS and IPS](../../../../resources/cybersecurity/defence.md) can do and what still requires an application decision.
+2. Compare [signing and encryption](../../../../resources/data-security/protection.md). The earlier [report handler](../../../../resources/web-technologies/server.md) demonstrates [validation](../../../../resources/secure-programming/validation.md) only. Show where you would add [branch authorization](../../../../resources/secure-programming/web.md) before the lookup.
+3. Draw a [data centre power path](../../../../resources/data-centres/facilities.md), calculate [RAID capacity](../../../../resources/data-centres/storage.md) and check [RPO and RTO](../../../../resources/data-centres/recovery.md) on a timeline.
+4. Choose a [cloud service model](../../../../resources/cloud-computing/models.md) and explain who maintains each component. Calculate [VM capacity](../../../../resources/cloud-computing/virtualization.md) after one host fails.
+5. Attempt the [branch reporting outage case](report-service-case.md) without notes, then use the [separate model answers](report-service-solution.md) for self-marking. The 15 marks are for this original exercise only.
 
 ## Remaining 50 marks
 

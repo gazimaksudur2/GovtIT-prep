@@ -17,8 +17,11 @@ Linked subjects include worked questions and quick revision. Unlinked subjects a
 | [Data communication](data-communication/README.md) | Calculate capacity and delay, detect errors and size windows |
 | [Computer networks and the Internet](computer-networks/README.md) | Allocate subnets, select routes and trace TCP and DNS |
 | [Web technologies and programming](web-technologies/README.md) | Trace a client request through DNS, HTTP, application and database |
-| Cybersecurity and secure programming | Identify risks, select safeguards and explain data protection |
-| Data centres, cloud and virtualization | Compare deployment models and plan recovery from failures |
+| [Cybersecurity](cybersecurity/README.md) | Assess risk, interpret alerts and explain access and incident decisions |
+| [Data security](data-security/README.md) | Reduce exposure and choose protections for records and messages |
+| [Secure programming](secure-programming/README.md) | Validate inputs, check permissions and handle retries safely |
+| [Data centres and recovery](data-centres/README.md) | Calculate storage, downtime and recovery margins |
+| [Cloud computing and virtualization](cloud-computing/README.md) | Compare deployment models and size workloads for failures |
 | Emerging technologies and big data | Explain use cases, limitations and data processing choices |
 | Fintech and banking | Trace payments and distinguish CBDC from other forms of money |
 | Statistics | Summarize data and interpret variation |
