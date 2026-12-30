@@ -17,4 +17,6 @@ Preparing for the Bangladesh Bank Assistant Director (ICT) written exam? Start w
 6. [Fintech and banking](resources/fintech-and-banking/README.md), [emerging technologies](resources/emerging-technologies/README.md) and [big data](resources/big-data/README.md)
 7. [Statistics](resources/statistics/README.md), [general mathematics](resources/mathematics/README.md) and [English writing and translation](resources/english/README.md)
 
-Try the [50-mark non-ICT practice set](jobs/bangladesh-bank/ad-ict/written/non-ict-practice.md). Full-length mock papers are planned. See the [nine-turn plan](PLAN.md) and [contributor instructions](AGENTS.md).
+Try the [50-mark non-ICT practice set](jobs/bangladesh-bank/ad-ict/written/non-ict-practice.md). Then attempt [two full 200-mark papers](jobs/bangladesh-bank/ad-ict/written/mock-tests/README.md) with separate answers, a score sheet and a syllabus map.
+
+See the [nine-turn plan](PLAN.md) and [contributor instructions](AGENTS.md).

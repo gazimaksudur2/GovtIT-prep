@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Job guides](../jobs/README.md)
 
-Each subject has a study sequence, worked questions and quick revision.
+Each subject has a study sequence, worked questions and quick revision. For Bangladesh Bank AD (ICT), use the [syllabus map](../jobs/bangladesh-bank/ad-ict/written/mock-tests/README.md) to match questions to lessons.
 
 | Subject | Skills to practise |
 |---|---|

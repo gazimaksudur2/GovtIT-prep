@@ -13,6 +13,8 @@ Source — Bangladesh Bank, Notice 95/2026, 3 December 2026, page 1, Written Tes
 | General Math Problems | 20 | 10% |
 | **Total** | **200** | **100%** |
 
+Use the [revision map](written/mock-tests/README.md) to find a lesson and practice question for each area.
+
 ## ICT coverage in notice order
 
 - Data Structure, Digital Logic and Algorithms

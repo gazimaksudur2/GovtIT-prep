@@ -84,4 +84,6 @@ The [notice summary](../syllabus.md) gives the section marks. The topics, questi
 
 ## Mock practice
 
-Two original papers and separate solutions are planned. For each attempt record the section, marks lost, reason and topic to revisit. Reattempt missed questions before taking the next paper.
+Start with [Mock 1](mock-tests/mock-01.md). Mark it using the [first answer key](mock-tests/mock-01-solution.md) and [revision map](mock-tests/README.md). Then attempt [Mock 2](mock-tests/mock-02.md) before opening its [answer key](mock-tests/mock-02-solution.md).
+
+For each attempt record the section, marks lost, reason and topic to revisit. Reattempt missed questions before taking the next paper.
