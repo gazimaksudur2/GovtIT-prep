@@ -11,7 +11,7 @@ Use this sequence to build on earlier concepts. Tick a group in your own copy on
 - [ ] [Digital logic](../../../../resources/digital-logic/README.md) → [Data structures](../../../../resources/data-structures/README.md) → [Algorithms](../../../../resources/algorithms/README.md). Draw a circuit and trace an algorithm by hand.
 - [ ] [Structured programming](../../../../resources/structured-programming/README.md) → [Object-oriented programming](../../../../resources/object-oriented-programming/README.md) → [Software engineering](../../../../resources/software-engineering/README.md). Trace code and turn a rule into a design and tests.
 - [ ] [Database management systems](../../../../resources/database-management/README.md) → [Operating systems](../../../../resources/operating-systems/README.md). Write a query, analyze a transaction conflict and trace CPU and memory decisions.
-- [ ] Data communication, networking, Internet, client-server architecture, web technology and programming. Trace a browser request and solve a subnet problem.
+- [ ] [Data communication](../../../../resources/data-communication/README.md) → [Computer networks and the Internet](../../../../resources/computer-networks/README.md) → [Web technologies and programming](../../../../resources/web-technologies/README.md). Allocate subnets and trace a report request through a client-server system.
 - [ ] Secure programming, cybersecurity, data security, data centres, cloud computing and virtualization. Explain how a banking service protects records and recovers from a failure.
 - [ ] Emerging technologies, big data, fintech, payment systems and CBDC. Draw a payment flow and explain where settlement occurs.
 
@@ -39,6 +39,16 @@ These are original exercises. The notice leaves the SQL dialect open. Use the SQ
 3. Trace the [transfer and rollback](../../../../resources/database-management/transactions.md). Draw the [precedence graph](../../../../resources/database-management/concurrency.md) and explain how its cycle differs from a [resource deadlock](../../../../resources/operating-systems/deadlocks.md).
 4. Draw the [CPU schedules](../../../../resources/operating-systems/scheduling.md) without looking at the answers. Check that your waiting and turnaround times differ by each job's burst time.
 5. Solve the [address translation](../../../../resources/operating-systems/memory.md), [page replacement](../../../../resources/operating-systems/replacement.md) and [disk movement](../../../../resources/operating-systems/storage.md) exercises. Label each answer with its unit.
+
+### Fourth practice session
+
+Start on paper. The notice does not prescribe a web programming language. These original exercises use HTML, CSS, JavaScript and Python with the previous session's fictional SQLite data.
+
+1. Calculate [channel capacity](../../../../resources/data-communication/signals.md) and draw the [two-link timeline](../../../../resources/data-communication/delay.md). State which delay changes if the packet doubles in size. Work the [CRC example](../../../../resources/data-communication/error-control.md) in both directions.
+2. Allocate the four [VLSM subnets](../../../../resources/computer-networks/subnetting.md). Mark the first and last usable addresses. Use the [forwarding table](../../../../resources/computer-networks/routing.md) to choose a route and explain which MAC address the sender needs.
+3. Draw the [DNS exchange](../../../../resources/computer-networks/services.md) and [TCP handshake](../../../../resources/computer-networks/transport.md). Follow the [client-server request](../../../../resources/web-technologies/architecture.md) and identify the IP address, port, URL path and parameter used at each step.
+4. Write a [GET request and response](../../../../resources/web-technologies/http.md) for an existing branch with no accounts. Explain the difference between [cached data and session state](../../../../resources/web-technologies/state.md).
+5. Sketch the [HTML form and JavaScript handler](../../../../resources/web-technologies/browser.md). Predict results for IDs 1, 3 and 9, then compare with the [server-side SQL and response logic](../../../../resources/web-technologies/server.md).
 
 ## Remaining 50 marks
 

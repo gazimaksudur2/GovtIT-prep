@@ -14,8 +14,9 @@ Linked subjects include worked questions and quick revision. Unlinked subjects a
 | [Software engineering](software-engineering/README.md) | Model requirements, design tests and calculate schedules |
 | [Database management systems](database-management/README.md) | Write SQL, normalize relations and reason about concurrent transactions |
 | [Operating systems](operating-systems/README.md) | Calculate scheduling metrics and trace page replacement |
-| Data communication and networking | Calculate transmission delays and subnets, explain protocols |
-| Internet and web programming | Trace a client request through DNS, HTTP, application and database |
+| [Data communication](data-communication/README.md) | Calculate capacity and delay, detect errors and size windows |
+| [Computer networks and the Internet](computer-networks/README.md) | Allocate subnets, select routes and trace TCP and DNS |
+| [Web technologies and programming](web-technologies/README.md) | Trace a client request through DNS, HTTP, application and database |
 | Cybersecurity and secure programming | Identify risks, select safeguards and explain data protection |
 | Data centres, cloud and virtualization | Compare deployment models and plan recovery from failures |
 | Emerging technologies and big data | Explain use cases, limitations and data processing choices |
