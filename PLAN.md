@@ -1,0 +1,21 @@
+# First release plan
+
+[Home](README.md) · [Subject map](resources/README.md) · [Written guide](jobs/bangladesh-bank/ad-ict/written/README.md)
+
+Estimate of nine review turns, including setup. Each row is a review point. If a large topic needs another turn, revise the estimate with the user instead of cutting worked examples.
+
+| Turn | Deliverable | State |
+|---|---|---|
+| 1 | Repository instructions, navigation, preserved notice, syllabus and study sequence | Ready for review |
+| 2 | Digital logic, data structures and algorithms with circuit examples, traces and complexity analysis | Planned |
+| 3 | Structured programming, OOP and software engineering with code tracing, design and testing | Planned |
+| 4 | DBMS and operating systems with SQL, normalization, transactions, scheduling and memory problems | Planned |
+| 5 | Data communication, networking, Internet, client-server architecture, web technology and programming with subnetting and request tracing | Planned |
+| 6 | Secure programming, cybersecurity, data security, data centres, cloud and virtualization with defensive scenarios | Planned |
+| 7 | Emerging technologies, big data, fintech, payment systems and CBDC with sourced Bangladesh examples | Planned |
+| 8 | Statistics, general math, English focus writing and Bangla-to-English translation with worked sets and model responses | Planned |
+| 9 | Two original 200-mark papers, separate worked solutions, suggested marking guides, revision links and final audit | Planned |
+
+For turns 2–8, publish reusable topic pages, written practice and quick revision alongside each subject index. Link them from the written guide. At each checkpoint review accuracy, depth and navigation. At release verify every syllabus item has a lesson and practice, both papers balance by section and every page can be reached from home.
+
+Outside this release are preliminary and viva preparation, other roles, a website and any unsourced past-paper collection.
