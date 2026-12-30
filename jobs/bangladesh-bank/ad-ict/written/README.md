@@ -9,7 +9,7 @@ ICT accounts for 150 of 200 marks. As a starting point, spend three of every fou
 Use this sequence to build on earlier concepts. Tick a group in your own copy once you can answer its practice questions without notes. Lesson links will be added as each group is published.
 
 - [ ] [Digital logic](../../../../resources/digital-logic/README.md) → [Data structures](../../../../resources/data-structures/README.md) → [Algorithms](../../../../resources/algorithms/README.md). Draw a circuit and trace an algorithm by hand.
-- [ ] Structured programming, OOP and software engineering. Explain a code fragment and design tests for it.
+- [ ] [Structured programming](../../../../resources/structured-programming/README.md) → [Object-oriented programming](../../../../resources/object-oriented-programming/README.md) → [Software engineering](../../../../resources/software-engineering/README.md). Trace code and turn a rule into a design and tests.
 - [ ] DBMS and operating systems. Work through a transaction conflict and a CPU scheduling problem.
 - [ ] Data communication, networking, Internet, client-server architecture, web technology and programming. Trace a browser request and solve a subnet problem.
 - [ ] Secure programming, cybersecurity, data security, data centres, cloud computing and virtualization. Explain how a banking service protects records and recovers from a failure.
@@ -20,6 +20,15 @@ Use this sequence to build on earlier concepts. Tick a group in your own copy on
 1. Draw the [K-map circuit](../../../../resources/digital-logic/boolean-algebra.md) from the minterms before checking the diagram.
 2. Trace the [queue](../../../../resources/data-structures/linear-structures.md) after every operation. Then use the same FIFO rule to show the [BFS frontier](../../../../resources/algorithms/graphs.md).
 3. Compare [insertion and merge sort](../../../../resources/algorithms/sorting.md) for nearly sorted records. Explain the time and space trade-off and how to preserve equal-key order.
+
+### Second practice session
+
+The notice names the programming subjects without prescribing a language. These exercises use C17 and C++17 to illustrate the concepts. Follow any language specified in the exam question.
+
+1. Trace the [C pointer example](../../../../resources/structured-programming/functions.md). Predict the three printed values before reading the trace. Then explain why redirecting a local pointer leaves the caller's pointer unchanged.
+2. Read the [Account contract](../../../../resources/object-oriented-programming/classes.md). Cover the method body and write your own withdrawal operation. Predict the result and balance after each request.
+3. Turn the same rule into [requirements and data flows](../../../../resources/software-engineering/requirements.md). Draw the [sequence diagram](../../../../resources/software-engineering/design.md) and derive [boundary tests](../../../../resources/software-engineering/testing.md). Explain why checking only the final balance can miss an error.
+4. Finish with the [critical path exercise](../../../../resources/software-engineering/estimation.md). Calculate earliest finishes before looking at the completed table.
 
 ## Remaining 50 marks
 

@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Core resources](../resources/README.md)
 
-The [written checklist](bangladesh-bank/ad-ict/written/README.md) now links to the first three ICT subjects.
+The [written checklist](bangladesh-bank/ad-ict/written/README.md) links to six ICT subjects and two guided practice sessions.
 
 | Organization | Role | Stage |
 |---|---|---|

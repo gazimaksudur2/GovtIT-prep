@@ -9,8 +9,9 @@ Linked subjects include worked questions and quick revision. Unlinked subjects a
 | [Digital logic](digital-logic/README.md) | Convert number systems, simplify Boolean expressions and draw circuits |
 | [Data structures](data-structures/README.md) | Trace operations and choose structures |
 | [Algorithms](algorithms/README.md) | Compare running times and solve graph and optimization problems |
-| Structured programming and OOP | Trace code, find errors and explain object design |
-| Software engineering | Turn requirements into designs and test cases |
+| [Structured programming](structured-programming/README.md) | Trace C functions and process strings, arrays and records |
+| [Object-oriented programming](object-oriented-programming/README.md) | Design classes and trace object lifetime and virtual calls |
+| [Software engineering](software-engineering/README.md) | Model requirements, design tests and calculate schedules |
 | Database management | Write SQL, normalize relations and reason about concurrent transactions |
 | Operating systems | Calculate scheduling metrics and trace page replacement |
 | Data communication and networking | Calculate transmission delays and subnets, explain protocols |

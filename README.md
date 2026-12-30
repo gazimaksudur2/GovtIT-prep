@@ -7,4 +7,6 @@ Preparing for the Bangladesh Bank Assistant Director (ICT) written exam? Start w
 | [Core resources](resources/README.md) | A subject map for learning and revision across exams |
 | [Job guides](jobs/README.md) | Notice references, exam coverage and preparation by role |
 
-**First release in progress.** Start with [digital logic](resources/digital-logic/README.md), [data structures](resources/data-structures/README.md) and [algorithms](resources/algorithms/README.md). Other lessons and mock papers are planned. See the [nine-turn plan](PLAN.md) and [contributor instructions](AGENTS.md).
+**First release in progress.** Start with [digital logic](resources/digital-logic/README.md), [data structures](resources/data-structures/README.md) and [algorithms](resources/algorithms/README.md). Then practise [structured programming](resources/structured-programming/README.md), [object-oriented programming](resources/object-oriented-programming/README.md) and [software engineering](resources/software-engineering/README.md).
+
+Other lessons and mock papers are planned. See the [nine-turn plan](PLAN.md) and [contributor instructions](AGENTS.md).
