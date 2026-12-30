@@ -22,8 +22,9 @@ Linked subjects include worked questions and quick revision. Unlinked subjects a
 | [Secure programming](secure-programming/README.md) | Validate inputs, check permissions and handle retries safely |
 | [Data centres and recovery](data-centres/README.md) | Calculate storage, downtime and recovery margins |
 | [Cloud computing and virtualization](cloud-computing/README.md) | Compare deployment models and size workloads for failures |
-| Emerging technologies and big data | Explain use cases, limitations and data processing choices |
-| Fintech and banking | Trace payments and distinguish CBDC from other forms of money |
+| [Fintech and banking](fintech-and-banking/README.md) | Trace Bangladesh payment flows, calculate settlement and explain CBDC |
+| [Emerging technologies](emerging-technologies/README.md) | Evaluate AI, IoT, automation and distributed ledger designs |
+| [Big data](big-data/README.md) | Compare analytical workloads, distributed computation and event processing |
 | Statistics | Summarize data and interpret variation |
 | General mathematics | Solve percentage, ratio, work and rate problems |
 | English and translation | Develop an argument and translate Bangla passages accurately |

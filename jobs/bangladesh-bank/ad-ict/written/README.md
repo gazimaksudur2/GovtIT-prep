@@ -6,14 +6,14 @@ ICT accounts for 150 of 200 marks. As a starting point, spend three of every fou
 
 ## ICT revision checklist
 
-Use this sequence to build on earlier concepts. Tick a group in your own copy once you can answer its practice questions without notes. Lesson links will be added as each group is published.
+Use this sequence to build on earlier concepts. Tick a group in your own copy once you can answer its practice questions without notes.
 
 - [ ] [Digital logic](../../../../resources/digital-logic/README.md) → [Data structures](../../../../resources/data-structures/README.md) → [Algorithms](../../../../resources/algorithms/README.md). Draw a circuit and trace an algorithm by hand.
 - [ ] [Structured programming](../../../../resources/structured-programming/README.md) → [Object-oriented programming](../../../../resources/object-oriented-programming/README.md) → [Software engineering](../../../../resources/software-engineering/README.md). Trace code and turn a rule into a design and tests.
 - [ ] [Database management systems](../../../../resources/database-management/README.md) → [Operating systems](../../../../resources/operating-systems/README.md). Write a query, analyze a transaction conflict and trace CPU and memory decisions.
 - [ ] [Data communication](../../../../resources/data-communication/README.md) → [Computer networks and the Internet](../../../../resources/computer-networks/README.md) → [Web technologies and programming](../../../../resources/web-technologies/README.md). Allocate subnets and trace a report request through a client-server system.
 - [ ] [Cybersecurity](../../../../resources/cybersecurity/README.md) → [Data security](../../../../resources/data-security/README.md) → [Secure programming](../../../../resources/secure-programming/README.md) → [Data centres](../../../../resources/data-centres/README.md) → [Cloud computing and virtualization](../../../../resources/cloud-computing/README.md). Explain how a reporting service protects data and recovers from a failure.
-- [ ] Emerging technologies, big data, fintech, payment systems and CBDC. Draw a payment flow and explain where settlement occurs.
+- [ ] [Fintech and banking](../../../../resources/fintech-and-banking/README.md) → [Emerging technologies](../../../../resources/emerging-technologies/README.md) → [Big data](../../../../resources/big-data/README.md). Trace payments, compare CBDC with deposits and reconcile event totals.
 
 ### First practice session
 
@@ -57,6 +57,14 @@ Start on paper. The notice does not prescribe a web programming language. These 
 3. Draw a [data centre power path](../../../../resources/data-centres/facilities.md), calculate [RAID capacity](../../../../resources/data-centres/storage.md) and check [RPO and RTO](../../../../resources/data-centres/recovery.md) on a timeline.
 4. Choose a [cloud service model](../../../../resources/cloud-computing/models.md) and explain who maintains each component. Calculate [VM capacity](../../../../resources/cloud-computing/virtualization.md) after one host fails.
 5. Attempt the [branch reporting outage case](report-service-case.md) without notes, then use the [separate model answers](report-service-solution.md) for self-marking. The 15 marks are for this original exercise only.
+
+### Sixth practice session
+
+1. Draw a [payment flow](../../../../resources/fintech-and-banking/settlement.md) and label authorization, clearing and settlement. Match payroll, cheques, ATM and urgent transfers to [Bangladesh systems](../../../../resources/fintech-and-banking/bangladesh.md).
+2. Explain how a [wallet](../../../../resources/fintech-and-banking/fintech.md), a QR code and a [CBDC](../../../../resources/fintech-and-banking/cbdc.md) differ. In a policy answer, distinguish Bangladesh Bank's February 2026 working paper from an issuance decision.
+3. Compare an [AI classifier](../../../../resources/emerging-technologies/ai.md) with [rule-based automation](../../../../resources/emerging-technologies/automation.md). Explain when a [shared ledger](../../../../resources/emerging-technologies/ledgers.md) might justify extra coordination.
+4. Calculate [storage volume](../../../../resources/big-data/architecture.md), trace a [MapReduce job](../../../../resources/big-data/distributed.md) and handle [late or duplicate records](../../../../resources/big-data/streams.md).
+5. Attempt the [15-mark payment cycle case](payment-case.md) before checking the [separate worked answers](payment-solution.md). The marks are for practice only.
 
 ## Remaining 50 marks
 

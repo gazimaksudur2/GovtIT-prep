@@ -11,8 +11,8 @@ Estimate of nine review turns, including setup. Each row is a review point. If a
 | 3 | Structured programming, OOP and software engineering with code tracing, design and testing | Complete |
 | 4 | DBMS and operating systems with SQL, normalization, transactions, scheduling and memory problems | Complete |
 | 5 | Data communication, networking, Internet, client-server architecture, web technology and programming with subnetting and request tracing | Complete |
-| 6 | Secure programming, cybersecurity, data security, data centres, cloud and virtualization with defensive scenarios | Ready for review |
-| 7 | Emerging technologies, big data, fintech, payment systems and CBDC with sourced Bangladesh examples | Planned |
+| 6 | Secure programming, cybersecurity, data security, data centres, cloud and virtualization with defensive scenarios | Complete |
+| 7 | Emerging technologies, big data, fintech, payment systems and CBDC with sourced Bangladesh examples | Ready for review |
 | 8 | Statistics, general math, English focus writing and Bangla-to-English translation with worked sets and model responses | Planned |
 | 9 | Two original 200-mark papers, separate worked solutions, suggested marking guides, revision links and final audit | Planned |
 
