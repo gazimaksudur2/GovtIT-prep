@@ -10,6 +10,7 @@ Use the same question at each layer. What is delivered, between which endpoints,
 - [ ] [IPv4 subnetting and VLSM](subnetting.md) — calculate address ranges and allocate several subnet sizes.
 - [ ] [Routing, address translation and IPv6](routing.md) — select the most specific route and trace a packet across a router.
 - [ ] [TCP, UDP and reliable delivery](transport.md) — trace connection setup, sequence numbers and acknowledgments.
+- [ ] [Allocate a branch network, select next hops and trace overlapping segments](branch-network.md).
 - [ ] [Internet services and name resolution](services.md) — distinguish address assignment, name resolution and application delivery.
 
 ## Quick revision

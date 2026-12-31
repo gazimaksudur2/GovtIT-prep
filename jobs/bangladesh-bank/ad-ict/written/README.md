@@ -8,7 +8,7 @@ ICT accounts for 150 of 200 marks. As a starting point, spend three of every fou
 
 Use this sequence to build on earlier concepts. Tick a group in your own copy once you can answer its practice questions without notes.
 
-- [ ] [Digital logic](../../../../resources/digital-logic/README.md) → [Data structures](../../../../resources/data-structures/README.md) → [Algorithms](../../../../resources/algorithms/README.md). Draw a circuit and trace an algorithm by hand.
+- [ ] [Digital logic](../../../../resources/digital-logic/README.md) → [Data structures](../../../../resources/data-structures/README.md) → [Algorithms](../../../../resources/algorithms/README.md). [Wire a MUX](../../../../resources/digital-logic/map-to-circuit.md), [derive a counter](../../../../resources/digital-logic/counter-design.md) and trace an algorithm by hand.
 - [ ] [Structured programming](../../../../resources/structured-programming/README.md) → [Object-oriented programming](../../../../resources/object-oriented-programming/README.md) → [Software engineering](../../../../resources/software-engineering/README.md). Trace code and turn a rule into a design and tests.
 - [ ] [Database management systems](../../../../resources/database-management/README.md) → [Operating systems](../../../../resources/operating-systems/README.md). Write a query, analyze a transaction conflict and trace CPU and memory decisions.
 - [ ] [Data communication](../../../../resources/data-communication/README.md) → [Computer networks and the Internet](../../../../resources/computer-networks/README.md) → [Web technologies and programming](../../../../resources/web-technologies/README.md). Allocate subnets and trace a report request through a client-server system.
@@ -20,6 +20,8 @@ Use this sequence to build on earlier concepts. Tick a group in your own copy on
 1. Draw the [K-map circuit](../../../../resources/digital-logic/boolean-algebra.md) from the minterms before checking the diagram.
 2. Trace the [queue](../../../../resources/data-structures/linear-structures.md) after every operation. Then use the same FIFO rule to show the [BFS frontier](../../../../resources/algorithms/graphs.md).
 3. Compare [insertion and merge sort](../../../../resources/algorithms/sorting.md) for nearly sorted records. Explain the time and space trade-off and how to preserve equal-key order.
+4. Draw the [AVL rotation](../../../../resources/data-structures/avl-rotations.md) and [build a heap](../../../../resources/data-structures/heaps.md). Check inorder for the search tree and parent-child order for the heap.
+5. [Compare routing and construction on one network](../../../../resources/algorithms/weighted-graph-traces.md). Explain why the fastest route can require a more expensive network.
 
 ### Second practice session
 
@@ -27,8 +29,10 @@ The notice names the programming subjects without prescribing a language. These 
 
 1. Trace the [C pointer example](../../../../resources/structured-programming/functions.md). Predict the three printed values before reading the trace. Then explain why redirecting a local pointer leaves the caller's pointer unchanged.
 2. Read the [Account contract](../../../../resources/object-oriented-programming/classes.md). Cover the method body and write your own withdrawal operation. Predict the result and balance after each request.
+   Compare the [C batch trace](../../../../resources/structured-programming/batch-trace.md) with the [C++ fee policy](../../../../resources/object-oriented-programming/policy-trace.md). Predict which decisions change when the fee is waived.
 3. Turn the same rule into [requirements and data flows](../../../../resources/software-engineering/requirements.md). Draw the [sequence diagram](../../../../resources/software-engineering/design.md) and derive [boundary tests](../../../../resources/software-engineering/testing.md). Explain why checking only the final balance can miss an error.
-4. Finish with the [critical path exercise](../../../../resources/software-engineering/estimation.md). Calculate earliest finishes before looking at the completed table.
+4. Try the [critical path exercise](../../../../resources/software-engineering/estimation.md). Calculate earliest finishes before looking at the completed table.
+5. Work through the [fee change](../../../../resources/software-engineering/fee-change.md). Write the rejection sequence, schedule and acceptance cases before reading the answers.
 
 ### Third practice session
 
@@ -36,9 +40,11 @@ These are original exercises. The notice leaves the SQL dialect open. Use the SQ
 
 1. Draw the [joint ownership model](../../../../resources/database-management/relational-model.md). Solve the [normalization problem](../../../../resources/database-management/normalization.md) from the dependencies alone. Justify both minimality of the key and losslessness of each split.
 2. Use the [practice tables](../../../../resources/database-management/sql.md) to write a [branch report](../../../../resources/database-management/reports.md) including branches with no accounts. Check why summing after a join to Ownership inflates the total.
+   Attempt the [eight SQL problems](../../../../resources/database-management/sql-practice.md) before reading the [worked answers](../../../../resources/database-management/sql-answers.md).
 3. Trace the [transfer and rollback](../../../../resources/database-management/transactions.md). Draw the [precedence graph](../../../../resources/database-management/concurrency.md) and explain how its cycle differs from a [resource deadlock](../../../../resources/operating-systems/deadlocks.md).
 4. Draw the [CPU schedules](../../../../resources/operating-systems/scheduling.md) without looking at the answers. Check that your waiting and turnaround times differ by each job's burst time.
 5. Solve the [address translation](../../../../resources/operating-systems/memory.md), [page replacement](../../../../resources/operating-systems/replacement.md) and [disk movement](../../../../resources/operating-systems/storage.md) exercises. Label each answer with its unit.
+6. Change one assumption at a time in the [CPU scheduling worksheet](../../../../resources/operating-systems/scheduling-practice.md) and [frame comparison](../../../../resources/operating-systems/frame-practice.md). Identify the first decision that changes.
 
 ### Fourth practice session
 
@@ -47,6 +53,7 @@ Start on paper. The notice does not prescribe a web programming language. These 
 1. Calculate [channel capacity](../../../../resources/data-communication/signals.md) and draw the [two-link timeline](../../../../resources/data-communication/delay.md). State which delay changes if the packet doubles in size. Work the [CRC example](../../../../resources/data-communication/error-control.md) in both directions.
 2. Allocate the four [VLSM subnets](../../../../resources/computer-networks/subnetting.md). Mark the first and last usable addresses. Use the [forwarding table](../../../../resources/computer-networks/routing.md) to choose a route and explain which MAC address the sender needs.
 3. Draw the [DNS exchange](../../../../resources/computer-networks/services.md) and [TCP handshake](../../../../resources/computer-networks/transport.md). Follow the [client-server request](../../../../resources/web-technologies/architecture.md) and identify the IP address, port, URL path and parameter used at each step.
+   Then solve the [unequal-rate timeline](../../../../resources/data-communication/packet-practice.md) and [branch network worksheet](../../../../resources/computer-networks/branch-network.md). Check units, gateway addresses and cumulative ACKs.
 4. Write a [GET request and response](../../../../resources/web-technologies/http.md) for an existing branch with no accounts. Explain the difference between [cached data and session state](../../../../resources/web-technologies/state.md).
 5. Sketch the [HTML form and JavaScript handler](../../../../resources/web-technologies/browser.md). Predict results for IDs 1, 3 and 9, then compare with the [server-side SQL and response logic](../../../../resources/web-technologies/server.md).
 

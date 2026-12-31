@@ -8,7 +8,9 @@ Work through the pages in order. Tick each task after solving the written practi
 
 - [ ] [Number systems and signed arithmetic](number-systems.md)
 - [ ] [Gates, Boolean algebra and Karnaugh maps](boolean-algebra.md)
+- [ ] [Four-variable maps, NAND gates and MUX wiring](map-to-circuit.md)
 - [ ] [Combinational and sequential circuits](circuits.md)
+- [ ] [Derive and verify counter inputs](counter-design.md)
 
 ## Quick revision
 

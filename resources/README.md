@@ -6,16 +6,16 @@ Each subject has a study sequence, worked questions and quick revision. For Bang
 
 | Subject | Skills to practise |
 |---|---|
-| [Digital logic](digital-logic/README.md) | Convert number systems, simplify Boolean expressions and draw circuits |
-| [Data structures](data-structures/README.md) | Trace operations and choose structures |
-| [Algorithms](algorithms/README.md) | Compare running times and solve graph and optimization problems |
-| [Structured programming](structured-programming/README.md) | Trace C functions and process strings, arrays and records |
-| [Object-oriented programming](object-oriented-programming/README.md) | Design classes and trace object lifetime and virtual calls |
-| [Software engineering](software-engineering/README.md) | Model requirements, design tests and calculate schedules |
-| [Database management systems](database-management/README.md) | Write SQL, normalize relations and reason about concurrent transactions |
-| [Operating systems](operating-systems/README.md) | Calculate scheduling metrics and trace page replacement |
-| [Data communication](data-communication/README.md) | Calculate capacity and delay, detect errors and size windows |
-| [Computer networks and the Internet](computer-networks/README.md) | Allocate subnets, select routes and trace TCP and DNS |
+| [Digital logic](digital-logic/README.md) | Convert signed values, [wire gates](digital-logic/map-to-circuit.md) and [design counters](digital-logic/counter-design.md) |
+| [Data structures](data-structures/README.md) | Trace queues, [rotate AVL trees](data-structures/avl-rotations.md) and [repair heaps](data-structures/heaps.md) |
+| [Algorithms](algorithms/README.md) | Compare running times, [trace weighted graphs](algorithms/weighted-graph-traces.md) and solve optimization problems |
+| [Structured programming](structured-programming/README.md) | Trace [pointer updates](structured-programming/batch-trace.md) and process strings, arrays and records |
+| [Object-oriented programming](object-oriented-programming/README.md) | Design classes and trace object lifetime and [virtual calls](object-oriented-programming/policy-trace.md) |
+| [Software engineering](software-engineering/README.md) | Model requirements, design tests and [estimate a fee change](software-engineering/fee-change.md) |
+| [Database management systems](database-management/README.md) | Attempt the [SQL bank](database-management/sql-practice.md), normalize relations and reason about concurrent transactions |
+| [Operating systems](operating-systems/README.md) | Compare [CPU schedules](operating-systems/scheduling-practice.md) and [frame counts](operating-systems/frame-practice.md) |
+| [Data communication](data-communication/README.md) | Calculate capacity and [packet delays](data-communication/packet-practice.md), detect errors and size windows |
+| [Computer networks and the Internet](computer-networks/README.md) | [Allocate subnets, select routes and trace TCP](computer-networks/branch-network.md) and DNS |
 | [Web technologies and programming](web-technologies/README.md) | Trace a client request through DNS, HTTP, application and database |
 | [Cybersecurity](cybersecurity/README.md) | Assess risk, interpret alerts and explain access and incident decisions |
 | [Data security](data-security/README.md) | Reduce exposure and choose protections for records and messages |

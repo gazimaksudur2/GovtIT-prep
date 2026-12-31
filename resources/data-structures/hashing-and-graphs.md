@@ -35,3 +35,25 @@ A matrix takes Θ(V²) space and tests adjacency in Θ(1). Ordinary adjacency li
 **Question 2.** An undirected network has 1,000 vertices and 1,500 edges without loops. Compare storage counts.
 
 **Model answer.** A matrix has 1,000,000 cells. Lists need 1,000 headers and 3,000 neighbour entries, two per edge. These are entry counts, not byte sizes.
+
+## Original written practice 3 — wrap around the table
+
+With capacity 7 and linear probing, insert 5,12,19,26. Delete 12 and try to insert 19 again. Keys must be unique. Show the probe sequence and final load.
+
+**Model answer.** All keys start at 5. They occupy 5,6,0,1 respectively. Mark 6 deleted. For 19, inspect 5, remember 6 as reusable and continue to 0. The key already exists, so leave 6 marked deleted. Three live keys remain, giving load 3/7. Stopping at 6 would create a duplicate.
+
+## Original written practice 4 — direction and weight
+
+Store A → B with weight 0, B → A with weight 2 and B → C with weight 4. Write a matrix and find the indegree of B.
+
+**Model answer.** Rows give sources, columns give destinations. A dash means absent.
+
+| From / To | A | B | C |
+|---|---|---|---|
+| A | – | 0 | – |
+| B | 2 | – | 4 |
+| C | – | – | – |
+
+Column B contains one edge, so its indegree is 1. Summing that column gives zero weight and would miss the edge if used as a count.
+
+**Revision.** Keep deleted slots distinct from never-used slots and zero-weight edges distinct from missing edges.

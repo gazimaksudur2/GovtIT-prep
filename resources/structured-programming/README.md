@@ -13,6 +13,7 @@ These examples use C17. The same control structures apply in many languages. Eac
 - [ ] [Arrays, strings and storage](arrays-and-memory.md) — count runs of digits and diagnose lifetime errors.
 - [ ] [Structures and files](records.md) — read a batch of records and distinguish a bad record from end of input.
 - [ ] [Writing a C program from a problem statement](written-programs.md) — find the second largest distinct value without sorting.
+- [ ] [Trace a batch through pointers](batch-trace.md) — repair an overwrite and trace recursive returns.
 
 ## Quick revision
 

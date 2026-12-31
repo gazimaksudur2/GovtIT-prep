@@ -10,6 +10,7 @@ Start by drawing the relationships. Use them to predict how many rows a query sh
 - [ ] [Functional dependencies and normalization](normalization.md) — find keys, decompose a relation and check the result.
 - [ ] [SQL tables, constraints and queries](sql.md) — create the practice data and write basic queries.
 - [ ] [Joins, grouping and subqueries](reports.md) — include empty groups, avoid double counting and handle ties.
+- [ ] [Attempt eight SQL problems](sql-practice.md) and [check the result sets](sql-answers.md).
 - [ ] [Indexes and query cost](indexing.md) — choose an access path and estimate page reads.
 - [ ] [Transactions and recovery](transactions.md) — trace a transfer through a rollback and a crash.
 - [ ] [Concurrency control](concurrency.md) — identify anomalies, draw a precedence graph and analyze locks.

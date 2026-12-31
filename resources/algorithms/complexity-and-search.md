@@ -51,3 +51,23 @@ Recursive binary search on indices takes T(n) = T(n/2) + Θ(1), with Θ(1) at si
 **Question.** For each of n rows a loop starts at j = 1 and doubles j while j ≤ n. How many visits for n = 8? Give a tight bound.
 
 **Model answer.** Each row visits 1,2,4,8. There are 32 visits. In general the count is n(floor(log₂ n)+1), so the running time is Θ(n log n) for constant work per visit.
+
+## Original written practice 2 — first occurrence
+
+Find the first 5 in [1,5,5,5,8,9,12]. Use inclusive bounds and record the saved index. What changes for an absent 6?
+
+**Model answer.** Start with saved = −1. On equality save mid and set hi = mid − 1. A smaller value still moves lo right.
+
+| lo | hi | mid | Value | Saved after comparison | Remaining range |
+|---|---|---|---|---|---|
+| 0 | 6 | 3 | 5 | 3 | 0–2 |
+| 0 | 2 | 1 | 5 | 1 | 0–0 |
+| 0 | 0 | 0 | 1 | 1 | Empty |
+
+Return 1. Searching for 6 examines indices 3,5,4 and returns −1. Returning the last midpoint would incorrectly report a match.
+
+## Original written practice 3 — nested loops
+
+The outer loop visits i = 1,2,4,…,n for n a power of two. Each inner loop makes i constant-time visits. Derive a tight bound and compare it with an inner loop that always makes n visits.
+
+**Model answer.** For n = 8 the first count is 1 + 2 + 4 + 8 = 15. Generally doubling the sum and subtracting the original leaves 2n − 1, giving Θ(n). The fixed inner loop makes n(1 + log₂ n) visits, giving Θ(n log n). Multiplying the maximum inner cost by every round overestimates the first loop.

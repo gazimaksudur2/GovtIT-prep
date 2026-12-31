@@ -1,6 +1,6 @@
 # Project instructions
 
-Apply these instructions across the repository. Help candidates prepare for Bangladesh government CSE and IT recruitment exams. The first release covers only Bangladesh Bank Assistant Director (ICT) written preparation. Follow the [release plan](PLAN.md). Complete one agreed milestone per turn, report checks and gaps, then ask the user to review before starting the next milestone. Update the plan when the user changes scope.
+Apply these instructions across the repository. Help candidates prepare for Bangladesh government CSE and IT recruitment exams. The first release covers only Bangladesh Bank Assistant Director (ICT) written preparation. Follow the [release plan](PLAN.md). Complete two or three agreed milestones per turn, report checks and gaps, then ask the user to review before starting the next batch. Update the plan when the user changes scope.
 
 ## Keep two content trees
 

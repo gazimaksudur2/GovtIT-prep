@@ -11,6 +11,7 @@ Software engineering applies disciplined methods to specifying, building, checki
 - [ ] [Design and UML](design.md) — assign responsibilities, draw object interactions and reduce coupling.
 - [ ] [Testing and coverage](testing.md) — derive boundary tests, decision rules and independent execution paths.
 - [ ] [Estimation and scheduling](estimation.md) — distinguish effort from duration and find the critical path.
+- [ ] [Follow a fee change from request to acceptance](fee-change.md) — connect the design, critical path, cost and regression tests.
 
 The middle three lessons build on the [Account example](../object-oriented-programming/classes.md). All figures and rules in the exercises are fictional.
 

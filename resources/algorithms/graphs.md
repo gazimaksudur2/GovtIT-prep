@@ -33,3 +33,5 @@ A minimum spanning tree connects all vertices of a connected undirected graph wi
 **Question.** With AB=2, AC=2 and BC=1, must a shortest-path tree from A minimize total edge weight?
 
 **Model answer.** No. Direct routes AB and AC each cost 2, giving a shortest-path tree of total 4. A minimum spanning tree uses BC and either direct edge, total 3. The indirect route from A then costs 3.
+
+Continue with [weighted graph traces](weighted-graph-traces.md) to compare the choices on one network.

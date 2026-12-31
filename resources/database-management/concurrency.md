@@ -52,3 +52,15 @@ If T2 reads a value written by T1, a recoverable schedule requires T1 to commit 
 **Question 2.** A transaction locks A, locks B, releases A and then requests C. Which rule fails?
 
 **Model answer.** Releasing A starts the shrinking phase. Acquiring C afterwards violates 2PL. Acquire all remaining required locks before the first release or keep locks through transaction completion.
+
+## Original written practice — two accounts, two orders
+
+Let X and Y be account balances. Read the schedule left to right. Each transaction reads both accounts and writes only one. Determine conflict serializability and repair the order without changing either transaction's internal steps.
+
+```text
+R1(X) R2(Y) R1(Y) R2(X) W1(X) W2(Y)
+```
+
+**Model answer.** R2(X) before W1(X) gives 2 → 1. R1(Y) before W2(Y) gives 1 → 2. The cycle rules out conflict serializability even though the writes target different accounts. Read-read pairs add no edges.
+
+Move R2(X) just after W1(X). Now W1(X) precedes R2(X) and R1(Y) precedes W2(Y). Both edges point 1 → 2. The early R2(Y) conflicts with no action of transaction 1 because transaction 1 only reads Y. This argument concerns operation order alone. Commit and recovery rules require separate checks.

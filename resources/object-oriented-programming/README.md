@@ -11,6 +11,7 @@ The examples use C++17. For a complete block with `main`, save it as `example.cp
 - [ ] [Classes, abstraction and encapsulation](classes.md) — enforce a rule even when a request fails.
 - [ ] [Inheritance, composition and object lifetime](relationships.md) — choose a relationship and trace construction and destruction.
 - [ ] [Polymorphism and abstract classes](polymorphism.md) — distinguish overload selection from virtual dispatch.
+- [ ] [Trace a withdrawal through a fee policy](policy-trace.md) — distinguish copies from references and test a fee boundary.
 
 ## Quick revision
 

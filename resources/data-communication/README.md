@@ -8,6 +8,7 @@ Start with the physical signal, then follow a block of bits onto a link. By the 
 
 - [ ] [Signals, media and capacity](signals.md) — distinguish bit rate from symbol rate and apply Nyquist and Shannon.
 - [ ] [Delay, throughput and switching](delay.md) — draw a transmission timeline for one or more links.
+- [ ] [Calculate router waiting times and useful data rates](packet-practice.md).
 - [ ] [Framing, error control and flow control](error-control.md) — calculate a CRC, locate a flipped bit and size a sender window.
 
 ## Quick revision

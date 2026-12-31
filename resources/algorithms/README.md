@@ -9,6 +9,7 @@ Work through the pages in order. Tick each task after solving the written practi
 - [ ] [Complexity, recursion and searching](complexity-and-search.md)
 - [ ] [Sorting methods and hand traces](sorting.md)
 - [ ] [Graph traversal, shortest paths and spanning trees](graphs.md)
+- [ ] [Compare route costs, spanning trees and Bellman–Ford passes](weighted-graph-traces.md)
 - [ ] [Greedy choice, dynamic programming and backtracking](design-techniques.md)
 
 ## Quick revision

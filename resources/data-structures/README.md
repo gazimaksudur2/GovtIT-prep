@@ -7,7 +7,9 @@
 Work through the pages in order. Tick each task after solving the written practice without notes.
 
 - [ ] [Arrays, linked lists, stacks and queues](linear-structures.md)
-- [ ] [Binary trees, search trees and heaps](trees.md)
+- [ ] [Binary trees and search tree deletion](trees.md)
+- [ ] [Restore AVL balance](avl-rotations.md)
+- [ ] [Build and repair binary heaps](heaps.md)
 - [ ] [Hash tables and graph representations](hashing-and-graphs.md)
 
 ## Quick revision

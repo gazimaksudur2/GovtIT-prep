@@ -8,10 +8,12 @@ An operating system manages processors, memory, storage and devices. It gives pr
 
 - [ ] [Processes, threads and system calls](processes.md) — draw the state transitions and predict process creation.
 - [ ] [CPU scheduling](scheduling.md) — draw four Gantt charts from the same arrivals.
+- [ ] [Recalculate schedules after changing a boundary rule](scheduling-practice.md).
 - [ ] [Synchronization and IPC](synchronization.md) — identify a lost update and order semaphore operations.
 - [ ] [Deadlocks and the Banker's algorithm](deadlocks.md) — compute remaining needs and a safe sequence.
 - [ ] [Memory management and paging](memory.md) — allocate holes, split addresses and calculate translation time.
 - [ ] [Virtual memory and page replacement](replacement.md) — trace FIFO, LRU and optimal replacement.
+- [ ] [Compare three and four frames on one reference string](frame-practice.md).
 - [ ] [File systems and disk scheduling](storage.md) — count block accesses and head movement.
 
 ## Quick revision

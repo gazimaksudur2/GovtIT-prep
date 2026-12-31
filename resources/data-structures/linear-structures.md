@@ -40,3 +40,49 @@ Let front point at the next removal and rear at the next insertion. Start both a
 **Question.** In a capacity-four circular queue insert A,B,C, remove two items, then insert D,E,F. Show physical and logical order.
 
 **Model answer.** The removals leave C at index 2. D goes to 3, E to 0 and F to 1. Physical slots read E,F,C,D. Starting at front = 2 the queue reads C,D,E,F. Rear = 2 and count = 4, so the next insertion would overflow.
+
+### Worked trace — distinguish slots from service order
+
+Here is the same exercise with one row per operation. A dash means an inactive slot. Removing an item need only advance front and decrease count, even if old bytes remain.
+
+| Operation | Slots 0,1,2,3 | Front | Rear | Count | Service order |
+|---|---|---|---|---|---|
+| Start | – – – – | 0 | 0 | 0 | Empty |
+| Add A | A – – – | 0 | 1 | 1 | A |
+| Add B | A B – – | 0 | 2 | 2 | A B |
+| Add C | A B C – | 0 | 3 | 3 | A B C |
+| Remove A | – B C – | 1 | 3 | 2 | B C |
+| Remove B | – – C – | 2 | 3 | 1 | C |
+| Add D | – – C D | 2 | 0 | 2 | C D |
+| Add E | E – C D | 2 | 1 | 3 | C D E |
+| Add F | E F C D | 2 | 2 | 4 | C D E F |
+
+Check rear = (front + count) mod capacity after each operation. For example after E, (2 + 3) mod 4 = 1.
+
+### Original written practice 2
+
+From the full queue above, try to insert G without overwriting. Remove twice and then insert G. Show the indices and order.
+
+**Model answer.** Reject the first insertion without changing either index. Removing C and D advances front to 0. Write G at slot 2 and advance rear to 3. The count is 3 and the order is E,F,G.
+
+### Original written practice 3
+
+Evaluate postfix `18 6 3 - /`. Show why operand order matters.
+
+**Model answer.** Push 18,6,3. Subtraction pops 3 then 6 and pushes 6 − 3 = 3. Division pops 3 then 18 and pushes 18 ÷ 3 = 6. Reversing only the subtraction gives −6 as the final result.
+
+### Original written practice 4
+
+Insert X after P in a singly linked list, then remove Q. Assume P, X and Q are distinct and X is initially detached. Show the links.
+
+**Model answer.**
+
+```text
+Start       P → Q → R → null
+Insert X    P → X → Q → R → null
+Remove Q    P → X → R → null
+```
+
+Set X.next to P.next, then P.next to X. Save Q = X.next before setting X.next to Q.next. Release Q only if the list owns it and no live reference needs it. Both changes take constant time given P.
+
+**Revision.** Preserve the remaining chain before changing a link. In a queue, read exactly count entries starting at front.

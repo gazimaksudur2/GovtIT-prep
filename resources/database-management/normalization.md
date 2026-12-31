@@ -74,3 +74,15 @@ Splitting into (Instructor, Course) and (Student, Instructor) is lossless. Check
 **Question.** Given R(P,Q,R,S,T) with PQ → R, R → S and S → T, find all candidate keys, the highest normal form assuming atomic values, and a lossless BCNF decomposition.
 
 **Model answer.** Both P and Q are necessary. Their closure adds R, then S and T. PQ is the only candidate key. No proper subset determines a non-prime attribute, so the relation meets 2NF. R → S violates 3NF because R is not a superkey and S is non-prime. Split off (S,T) on S and then (R,S) on R, leaving (P,Q,R). Each intersection determines the removed relation. Each original dependency remains enforceable in one table.
+
+## Original written practice — preserve ownership history
+
+Suppose an owner can leave and later rejoin the same account. In H(customer, account, start, name, branch, end), each customer has one name, each account belongs to one branch and each customer-account pair can start at most one period per date. Assume only customer → name, account → branch and (customer, account, start) → end and their consequences. Find the key and a lossless BCNF decomposition.
+
+**Model answer.** Customer, account and start occur on no right side, so every key includes all three. Their closure adds name, branch and end, giving the only candidate key. The original two-column ownership key would reject a second period.
+
+1. Split out Customer(customer, name). The shared customer determines the entire extracted table.
+2. Split out AccountBranch(account, branch). The shared account determines that table.
+3. Retain Period(customer, account, start, end). Its three-column determinant is a key.
+
+Both splits are lossless by the shared determinant test. Each given dependency remains local and each nontrivial determinant in the resulting tables is a superkey. The key alone cannot prevent overlapping periods with different starts.

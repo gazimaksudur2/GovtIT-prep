@@ -38,3 +38,17 @@ Top-down memoization caches recursive answers when first needed. Bottom-up tabul
 **Question.** How can backtracking prune a subset-sum search for target 6 with positive items 4,3,2?
 
 **Model answer.** After choosing 4 and 3 the sum is 7. No remaining positive item can reduce it. Undo 3 and try 2, reaching 6. Negative items would invalidate this pruning rule.
+
+## Original written practice 3 — reconstruct a selection
+
+Use the knapsack table above at capacities 5 and 4. Name the selected items. Explain with numbers why a left-to-right update of a single row can fail.
+
+**Model answer.** At capacity 5 the last two rows both give 7. Skip C. The previous row improves on 3, so take B and reduce capacity to 2. Take A for a total value of 4 + 3 = 7. At capacity 4, C improves 4 to 6 and consumes all capacity.
+
+For a single row initially filled with zeros, processing A upwards writes 3 at capacity 2. At capacity 4 it then reads that updated 3 and writes 3 + 3 = 6. This uses A twice. A descending scan reads the previous item's values and leaves 3 at capacity 4 after A alone.
+
+## Original written practice 4 — challenge a greedy rule
+
+For intervals [0,4), [3,5), [4,8), a student always picks the shortest available activity. Does this maximize the number scheduled?
+
+**Model answer.** The shortest interval [3,5) blocks both others, yielding one activity. Earliest finish takes [0,4) and then [4,8), yielding two. Check the endpoint convention before rejecting the second activity.
